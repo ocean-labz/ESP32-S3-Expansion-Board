@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 710" width="980" height="710" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="980" height="710" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+
+  <!-- OceanLabz Navy Header -->
+  <rect width="980" height="72" rx="12" fill="#0f172a"/>
+  <rect y="56" width="980" height="16" fill="#0f172a"/>
+  <line x1="0" y1="72" x2="980" y2="72" stroke="#06b6d4" stroke-width="3"/>
+
+  <!-- OceanLabz Logo Mark -->
+  <rect x="20" y="14" width="44" height="44" rx="10" fill="#1e293b" stroke="#22d3ee" stroke-width="2"/>
+  <path d="M28 40 Q35 26 42 38 T56 32" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="28" cy="40" r="2.8" fill="#ffffff"/>
+  <circle cx="42" cy="38" r="2.8" fill="#06b6d4"/>
+  <circle cx="56" cy="32" r="2.8" fill="#ffffff"/>
+  <text x="76" y="34" font-size="14" font-weight="800" fill="#ffffff">Ocean<tspan fill="#22d3ee">Labz</tspan></text>
+  <text x="76" y="50" font-size="9.5" font-weight="600" fill="#94a3b8" letter-spacing="0.8">oceanlabz.com</text>
+
+  <!-- Title -->
+  <text x="530" y="35" text-anchor="middle" font-size="18.5" font-weight="700" fill="#ffffff">Test 03 — Live OV2640 Camera Preview on 1.8" ST7735 TFT</text>
+  <text x="530" y="55" text-anchor="middle" font-size="11.5" fill="#22d3ee">03_Camera_Test/01_camera_test/01_camera_test.ino</text>
+
+  <!-- Tasteful corner watermark -->
+  <text x="958" y="96" text-anchor="end" font-size="10.5" font-weight="600" fill="#64748b" fill-opacity="0.55">OceanLabz • oceanlabz.com</text>
+
+  <!-- ESP32-S3 Center Board -->
+  <rect x="355" y="108" width="270" height="482" rx="12" fill="#0f172a" stroke="#06b6d4" stroke-width="2"/>
+  <rect x="382" y="122" width="216" height="46" rx="6" fill="#1e293b"/>
+  <text x="490" y="144" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">ESP32-S3</text>
+  <text x="490" y="160" text-anchor="middle" font-size="11" fill="#22d3ee">Expansion Board (PSRAM Rec.)</text>
+
+  <!-- Left Pins (OV2640 Camera) -->
+  <g font-size="11" font-weight="600" fill="#e2e8f0">
+    <circle cx="355" cy="192" r="4.5" fill="#2563eb"/><text x="366" y="196">GPIO15 (XCLK 20 MHz)</text>
+    <circle cx="355" cy="217" r="4.5" fill="#2563eb"/><text x="366" y="221">GPIO13 (PCLK)</text>
+    <circle cx="355" cy="242" r="4.5" fill="#7c3aed"/><text x="366" y="246">GPIO6  (VSYNC)</text>
+    <circle cx="355" cy="267" r="4.5" fill="#7c3aed"/><text x="366" y="271">GPIO7  (HREF)</text>
+    <circle cx="355" cy="292" r="4.5" fill="#16a34a"/><text x="366" y="296">GPIO4  (SIOD / SDA)</text>
+    <circle cx="355" cy="317" r="4.5" fill="#7c3aed"/><text x="366" y="321">GPIO5  (SIOC / SCL)</text>
+    <circle cx="355" cy="347" r="4.5" fill="#16a34a"/><text x="366" y="351">GPIO11 (D0 / Y2)</text>
+    <circle cx="355" cy="372" r="4.5" fill="#16a34a"/><text x="366" y="376">GPIO9  (D1 / Y3)</text>
+    <circle cx="355" cy="397" r="4.5" fill="#16a34a"/><text x="366" y="401">GPIO8  (D2 / Y4)</text>
+    <circle cx="355" cy="422" r="4.5" fill="#16a34a"/><text x="366" y="426">GPIO10 (D3 / Y5)</text>
+    <circle cx="355" cy="447" r="4.5" fill="#16a34a"/><text x="366" y="451">GPIO12 (D4 / Y6)</text>
+    <circle cx="355" cy="472" r="4.5" fill="#16a34a"/><text x="366" y="476">GPIO18 (D5 / Y7)</text>
+    <circle cx="355" cy="497" r="4.5" fill="#16a34a"/><text x="366" y="501">GPIO17 (D6 / Y8)</text>
+    <circle cx="355" cy="522" r="4.5" fill="#16a34a"/><text x="366" y="526">GPIO16 (D7 / Y9)</text>
+    <text x="366" y="555" font-size="10" fill="#94a3b8">PWDN = -1 (Not Connected)</text>
+    <text x="366" y="571" font-size="10" fill="#94a3b8">RESET = -1 (Not Connected)</text>
+  </g>
+
+  <!-- Right Pins (ST7735 TFT) -->
+  <g font-size="11" font-weight="600" fill="#e2e8f0" text-anchor="end">
+    <circle cx="625" cy="215" r="4.5" fill="#dc2626"/><text x="614" y="219">3.3V</text>
+    <circle cx="625" cy="247" r="4.5" fill="#1f2937" stroke="#94a3b8" stroke-width="1"/><text x="614" y="251">GND</text>
+    <circle cx="625" cy="279" r="4.5" fill="#7c3aed"/><text x="614" y="283">GPIO19 (BL)</text>
+    <circle cx="625" cy="311" r="4.5" fill="#2563eb"/><text x="614" y="315">GPIO45 (SCLK)</text>
+    <circle cx="625" cy="343" r="4.5" fill="#16a34a"/><text x="614" y="347">GPIO21 (MOSI)</text>
+    <circle cx="625" cy="375" r="4.5" fill="#7c3aed"/><text x="614" y="379">GPIO47 (D/C)</text>
+    <circle cx="625" cy="407" r="4.5" fill="#7c3aed"/><text x="614" y="411">GPIO3  (CS)</text>
+    <circle cx="625" cy="439" r="4.5" fill="#7c3aed"/><text x="614" y="443">GPIO20 (RST)</text>
+  </g>
+
+  <!-- OV2640 Camera Box (Left) -->
+  <rect x="42" y="135" width="210" height="450" rx="10" fill="#ffffff" stroke="#0891b2" stroke-width="2"/>
+  <rect x="42" y="135" width="210" height="34" rx="10" fill="#1e293b"/>
+  <rect x="42" y="155" width="210" height="14" fill="#1e293b"/>
+  <text x="147" y="157" text-anchor="middle" font-size="13" font-weight="700" fill="#22d3ee">OV2640 Camera (DVP)</text>
+  <circle cx="110" cy="260" r="34" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <circle cx="110" cy="260" r="21" fill="#0f172a"/>
+  <circle cx="110" cy="260" r="10" fill="#06b6d4"/>
+  <circle cx="105" cy="255" r="3" fill="#e0f2fe"/>
+  <text x="110" y="314" text-anchor="middle" font-size="10" fill="#475569">RGB565 QQVGA</text>
+  <text x="110" y="328" text-anchor="middle" font-size="10" fill="#475569">160 x 120</text>
+  <text x="110" y="350" text-anchor="middle" font-size="9" fill="#64748b">Onboard Power / GND</text>
+  <text x="110" y="363" text-anchor="middle" font-size="9" fill="#64748b">(exact rails Not verified)</text>
+
+  <g font-size="11" font-weight="600" fill="#0f172a" text-anchor="end">
+    <text x="240" y="196">XCLK</text>
+    <text x="240" y="221">PCLK</text>
+    <text x="240" y="246">VSYNC</text>
+    <text x="240" y="271">HREF</text>
+    <text x="240" y="296">SIOD</text>
+    <text x="240" y="321">SIOC</text>
+    <text x="240" y="351">D0 / Y2</text>
+    <text x="240" y="376">D1 / Y3</text>
+    <text x="240" y="401">D2 / Y4</text>
+    <text x="240" y="426">D3 / Y5</text>
+    <text x="240" y="451">D4 / Y6</text>
+    <text x="240" y="476">D5 / Y7</text>
+    <text x="240" y="501">D6 / Y8</text>
+    <text x="240" y="526">D7 / Y9</text>
+    <text x="240" y="555" font-size="10" fill="#94a3b8">PWDN (N/C)</text>
+    <text x="240" y="571" font-size="10" fill="#94a3b8">RESET (N/C)</text>
+  </g>
+
+  <!-- 1.8" ST7735 TFT Box (Right) -->
+  <rect x="735" y="160" width="200" height="315" rx="10" fill="#ffffff" stroke="#0891b2" stroke-width="2"/>
+  <rect x="735" y="160" width="200" height="34" rx="10" fill="#0e7490"/>
+  <rect x="735" y="180" width="200" height="14" fill="#0e7490"/>
+  <text x="835" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1.8" ST7735 TFT</text>
+  <g font-size="11" font-weight="600" fill="#0f172a">
+    <text x="752" y="219">VCC</text>
+    <text x="752" y="251">GND</text>
+    <text x="752" y="283">BL</text>
+    <text x="752" y="315">CLK</text>
+    <text x="752" y="347">DIN</text>
+    <text x="752" y="379">D/C</text>
+    <text x="752" y="411">CS</text>
+    <text x="752" y="443">RST</text>
+  </g>
+  <rect x="810" y="230" width="108" height="86" rx="4" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+  <rect x="812" y="234" width="104" height="78" fill="#1e293b"/>
+  <circle cx="864" cy="268" r="16" fill="#22d3ee"/>
+  <text x="864" y="303" text-anchor="middle" font-size="8.5" font-weight="700" fill="#e2e8f0">LIVE 160x120</text>
+  <text x="864" y="338" text-anchor="middle" font-size="9.5" fill="#475569">drawRGBBitmap</text>
+  <text x="864" y="352" text-anchor="middle" font-size="9.5" fill="#475569">(0, 4, buf, 160, 120)</text>
+
+  <!-- Wires -->
+  <g fill="none" stroke-width="2.4" stroke-linecap="round">
+    <line x1="252" y1="192" x2="355" y2="192" stroke="#2563eb"/>
+    <line x1="252" y1="217" x2="355" y2="217" stroke="#2563eb"/>
+    <line x1="252" y1="242" x2="355" y2="242" stroke="#7c3aed"/>
+    <line x1="252" y1="267" x2="355" y2="267" stroke="#7c3aed"/>
+    <line x1="252" y1="292" x2="355" y2="292" stroke="#16a34a"/>
+    <line x1="252" y1="317" x2="355" y2="317" stroke="#7c3aed"/>
+    <line x1="252" y1="347" x2="355" y2="347" stroke="#16a34a"/>
+    <line x1="252" y1="372" x2="355" y2="372" stroke="#16a34a"/>
+    <line x1="252" y1="397" x2="355" y2="397" stroke="#16a34a"/>
+    <line x1="252" y1="422" x2="355" y2="422" stroke="#16a34a"/>
+    <line x1="252" y1="447" x2="355" y2="447" stroke="#16a34a"/>
+    <line x1="252" y1="472" x2="355" y2="472" stroke="#16a34a"/>
+    <line x1="252" y1="497" x2="355" y2="497" stroke="#16a34a"/>
+    <line x1="252" y1="522" x2="355" y2="522" stroke="#16a34a"/>
+
+    <line x1="625" y1="215" x2="735" y2="215" stroke="#dc2626"/>
+    <line x1="625" y1="247" x2="735" y2="247" stroke="#1f2937"/>
+    <line x1="625" y1="279" x2="735" y2="279" stroke="#7c3aed"/>
+    <line x1="625" y1="311" x2="735" y2="311" stroke="#2563eb"/>
+    <line x1="625" y1="343" x2="735" y2="343" stroke="#16a34a"/>
+    <line x1="625" y1="375" x2="735" y2="375" stroke="#7c3aed"/>
+    <line x1="625" y1="407" x2="735" y2="407" stroke="#7c3aed"/>
+    <line x1="625" y1="439" x2="735" y2="439" stroke="#7c3aed"/>
+  </g>
+
+  <g font-size="9.5" font-weight="600" fill="#334155" text-anchor="middle">
+    <text x="680" y="211">3.3V</text>
+    <text x="680" y="243">GND</text>
+    <text x="680" y="275">BL</text>
+    <text x="680" y="307">SCLK</text>
+    <text x="680" y="339">MOSI</text>
+    <text x="680" y="371">D/C</text>
+    <text x="680" y="403">CS</text>
+    <text x="680" y="435">RST</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="42" y="610" width="893" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g font-size="11" font-weight="600" fill="#0f172a">
+    <line x1="70" y1="630" x2="105" y2="630" stroke="#dc2626" stroke-width="3.5"/><text x="113" y="634">3.3V Power</text>
+    <line x1="220" y1="630" x2="255" y2="630" stroke="#1f2937" stroke-width="3.5"/><text x="263" y="634">GND</text>
+    <line x1="340" y1="630" x2="375" y2="630" stroke="#2563eb" stroke-width="3.5"/><text x="383" y="634">Clocks (XCLK/PCLK/SCLK)</text>
+    <line x1="560" y1="630" x2="595" y2="630" stroke="#16a34a" stroke-width="3.5"/><text x="603" y="634">Data (D0-D7/SIOD/MOSI)</text>
+    <line x1="775" y1="630" x2="810" y2="630" stroke="#7c3aed" stroke-width="3.5"/><text x="818" y="634">Sync / Control</text>
+  </g>
+
+  <!-- Footer -->
+  <rect y="670" width="980" height="40" rx="12" fill="#0f172a"/>
+  <rect y="670" width="980" height="16" fill="#0f172a"/>
+  <text x="32" y="695" font-size="11" font-weight="600" fill="#22d3ee">OceanLabz — Explore. Build. Innovate.</text>
+  <text x="490" y="695" text-anchor="middle" font-size="11" fill="#cbd5e1">https://oceanlabz.com</text>
+  <text x="948" y="695" text-anchor="end" font-size="10.5" fill="#94a3b8">© 2026 OceanLabz. All Rights Reserved.</text>
+</svg>
